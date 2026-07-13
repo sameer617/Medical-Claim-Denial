@@ -1,0 +1,32 @@
+# Aetna Clinical Policy Bulletin — Musculoskeletal Surgery Medical Necessity
+
+## Total Knee / Hip Arthroplasty (CPT 27447, 27130)
+Aetna considers total joint arthroplasty medically necessary when ALL of the
+following are documented:
+- Radiographic evidence of advanced degenerative joint disease (Kellgren-
+  Lawrence grade 3 or 4), AND
+- A minimum of 3 months of conservative treatment attempted and failed,
+  including at least TWO of: physical therapy, NSAIDs/analgesics,
+  intra-articular corticosteroid or viscosupplementation injections, AND
+- Documented functional impairment affecting activities of daily living.
+
+Note: conservative treatment need not be continuous for 3 months if the
+member has documented contraindications to specific therapies (e.g., NSAID
+intolerance, injection allergy) — in that case, alternate conservative
+measures satisfy the requirement and should be cited explicitly in appeals.
+
+## Physical Therapy Beyond Initial Authorization (CPT 97110, 97140)
+Continued PT beyond the initial 12-visit authorization is medically
+necessary when the treating provider documents objective, measurable
+functional improvement (e.g., validated outcome measure score change,
+increased range of motion, increased strength grade) attributable to the
+therapy, AND a revised plan of care with specific functional goals.
+
+Appeals citing outcome measure trends (not just subjective improvement) have
+a materially higher success rate under this policy.
+
+## Lumbar Spine Surgery (CPT 63030, 63047)
+Medically necessary when conservative therapy (PT, epidural steroid
+injection, or medication management) of at least 6 weeks has failed AND
+imaging correlates with clinical presentation (radiculopathy matching nerve
+root distribution).

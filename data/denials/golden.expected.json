@@ -1,0 +1,11 @@
+{
+  "patient_ref": "Maria Delgado",
+  "claim_number": "CLM-2026-0031887",
+  "service_date": "2026-02-10",
+  "cpt_codes": ["27447"],
+  "icd_codes": ["M17.11"],
+  "carc_code": "50",
+  "rarc_code": "N115",
+  "denial_reason_raw": "This service was determined to not be medically necessary based on the clinical documentation submitted. Insufficient evidence of conservative treatment (physical therapy, NSAIDs, or injections) attempted prior to surgical intervention, as required under coverage policy for total knee arthroplasty.",
+  "billed_amount": 38450.00
+}

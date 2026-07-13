@@ -1,0 +1,34 @@
+# deps
+node_modules/
+.pnpm-store/
+
+# env — source of truth is the shared vault, never commit real secrets
+.env
+.env.local
+apps/web/.env
+apps/web/.env.local
+!.env.example
+
+# python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# build
+dist/
+apps/web/dist/
+*.tsbuildinfo
+
+# insforge
+.insforge/
+
+# editor / os
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# logs
+*.log
+npm-debug.log*

@@ -1,0 +1,35 @@
+Blue Cross Blue Shield
+Provider Correspondence
+PO Box 660044
+Dallas, TX 75266
+
+Date: 02/25/2026
+
+RE: Claim Denial
+Patient: Angela Ferreira
+Member ID: BCBS-3391082
+Claim Number: CLM-2026-0027754
+Date of Service: 01/30/2026
+
+Dear Provider,
+
+The claim referenced above has been denied.
+
+Procedure(s) billed: CPT 95810 (Polysomnography)
+Diagnosis code(s): G47.33
+
+Reason for denial: Claim lacks information needed for adjudication. The
+referring physician's order and sleep study interpretation report were not
+included with the submitted claim.
+
+Claim Adjustment Reason Code: 16 (Claim/service lacks information or has
+submission/billing error(s))
+Remittance Advice Remark Code: MA130
+
+Total billed amount: $3,400.00
+
+Please resubmit with the missing documentation, or file an appeal within
+180 days with the complete records attached.
+
+Sincerely,
+BCBS Claims Department

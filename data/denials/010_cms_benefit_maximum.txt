@@ -1,0 +1,34 @@
+Centers for Medicare & Medicaid Services
+Medicare Administrative Contractor
+PO Box 39
+Baltimore, MD 21244
+
+Date: 03/05/2026
+
+RE: Medicare Remittance Advice — Denial
+Patient: Grace Kim
+Medicare ID: 2FH5-UF6-NL83
+Claim Number: CLM-2026-0048833
+Date of Service: 02/01/2026
+
+Dear Provider,
+
+The claim referenced above has been denied.
+
+Procedure(s) billed: CPT 97110 (Therapeutic exercise)
+Diagnosis code(s): M25.561
+
+Reason for denial: The annual therapy benefit maximum has been reached for
+this beneficiary for the current calendar year.
+
+Claim Adjustment Reason Code: 119 (Benefit maximum for this time period or
+occurrence has been reached)
+
+Total billed amount: $1,240.00
+
+Exception requests for medically necessary therapy beyond the cap may be
+submitted with documentation supporting continued medical necessity within
+120 days.
+
+Sincerely,
+Medicare Administrative Contractor

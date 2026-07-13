@@ -1,0 +1,35 @@
+Cigna Healthcare
+Claims Review Unit
+PO Box 188061
+Chattanooga, TN 37422
+
+Date: 02/20/2026
+
+RE: Notice of Adverse Benefit Determination
+Patient: Priya Nair
+Member ID: CIG-4482910
+Claim Number: CLM-2026-0033120
+Date of Service: 01/25/2026
+
+Dear Provider,
+
+Your claim for the service below has been denied in part.
+
+Procedure(s) billed: CPT 47562 (Laparoscopic cholecystectomy), CPT 49320
+(Diagnostic laparoscopy)
+Diagnosis code(s): K80.20
+
+Reason for denial: CPT 49320 is bundled into CPT 47562 when performed
+during the same surgical session and is not separately payable.
+
+Claim Adjustment Reason Code: 97 (The benefit for this service is included
+in the payment/allowance for another service/procedure that has already
+been adjudicated)
+
+Total billed amount: $8,900.00
+
+Appeals must be submitted within 180 days with operative report
+documentation.
+
+Sincerely,
+Cigna Claims Review

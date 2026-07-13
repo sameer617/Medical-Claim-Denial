@@ -1,0 +1,33 @@
+UnitedHealthcare
+Provider Appeals & Grievances
+PO Box 30991
+Salt Lake City, UT 84130
+
+Date: 02/12/2026
+
+RE: Claim Denial Notification
+Patient: Samuel Osei
+Member ID: UHC-8871345
+Claim Number: CLM-2026-0022187
+Date of Service: 01/18/2026
+
+Dear Provider,
+
+The above claim has been reviewed and denied.
+
+Procedure(s) billed: CPT 70553 (MRI brain with and without contrast)
+Diagnosis code(s): G43.919
+
+Reason for denial: Prior authorization was required for this advanced
+imaging service and was not obtained.
+
+Claim Adjustment Reason Code: 197 (Precertification/authorization/
+notification absent)
+
+Total billed amount: $4,750.00
+
+An appeal may be submitted within 180 days with evidence of prior
+authorization or urgent/emergent circumstances that precluded obtaining one.
+
+Sincerely,
+UnitedHealthcare Claims Department

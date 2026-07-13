@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "insforge": {
+      "command": "cmd",
+      "args": [
+        "/c",
+        "npx",
+        "-y",
+        "@insforge/mcp@latest"
+      ],
+      "env": {
+        "API_KEY": "ik_524c8a83f206f21dcd3d967d9d64bc03",
+        "API_BASE_URL": "https://ytg4avc8.us-east.insforge.app"
+      }
+    }
+  }
+}

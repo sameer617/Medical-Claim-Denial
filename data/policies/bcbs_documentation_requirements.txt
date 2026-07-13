@@ -1,0 +1,30 @@
+# Blue Cross Blue Shield — Documentation & Medical Necessity Requirements
+
+## Claims Lacking Information (CARC 16 / RARC MA130)
+Common missing-documentation denials and their cure:
+- Polysomnography (CPT 95810): requires referring physician order AND the
+  sleep study interpretation report with AHI/RDI values. Submit both with
+  the appeal; a claim resubmission alone without the report will not
+  overturn the denial.
+- Durable Medical Equipment (CPT E0470 and similar): requires a signed
+  physician order/prescription, a qualifying diagnosis, and — for
+  respiratory assist devices — a qualifying sleep study or ABG result
+  showing the required clinical thresholds.
+
+## Lumbar Spine Surgery Medical Necessity (CPT 63030)
+Requires documentation of:
+- A minimum of 6 weeks of failed conservative therapy (PT, injections, or
+  medication management), AND
+- Imaging (MRI or CT) demonstrating nerve root compression or disc
+  pathology that anatomically correlates with the clinical presentation
+  (dermatomal pain pattern, positive straight leg raise, or motor/sensory
+  deficit matching the level).
+
+Appeals lacking either element are rarely successful; appeals with both
+elements clearly documented have a high overturn rate.
+
+## Bundled Endoscopy Procedures
+Diagnostic endoscopy codes bundled into therapeutic/biopsy codes performed
+in the same session (e.g., CPT 43235 into 43239) are not separately payable
+absent a distinct, medically necessary indication documented separately from
+the primary procedure.

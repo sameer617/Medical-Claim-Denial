@@ -1,0 +1,39 @@
+Aetna Better Health
+Claims Correspondence Unit
+PO Box 14079
+Lexington, KY 40512
+
+Date: 03/14/2026
+
+RE: Notice of Denial of Payment
+Patient: Maria Delgado
+Member ID: AET-8842091
+Claim Number: CLM-2026-0031887
+Date of Service: 02/10/2026
+
+Dear Provider,
+
+This letter is to inform you that the above-referenced claim has been denied.
+
+Procedure(s) billed: CPT 27447 (Total knee arthroplasty)
+Diagnosis code(s): M17.11
+
+Reason for denial: This service was determined to not be medically necessary
+based on the clinical documentation submitted. Our review found insufficient
+evidence of conservative treatment (physical therapy, NSAIDs, or injections)
+attempted prior to surgical intervention, as required under our coverage
+policy for total knee arthroplasty.
+
+Claim Adjustment Reason Code: 50 (Non-covered services because this is not
+deemed a medical necessity by the payer)
+Remittance Advice Remark Code: N115
+
+Total billed amount: $38,450.00
+
+You have the right to appeal this decision within 180 days of the date of
+this notice. Please submit additional clinical documentation supporting
+medical necessity, including records of prior conservative treatment, to the
+address above.
+
+Sincerely,
+Aetna Claims Review Department

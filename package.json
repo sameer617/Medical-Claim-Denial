@@ -1,0 +1,17 @@
+{
+  "name": "denial-loop",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Denial Loop — AI agent that reads a medical claim denial, retrieves policy evidence, scores appealability, drafts a cited appeal, and learns from outcomes.",
+  "packageManager": "pnpm@9.0.0",
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "pnpm --filter web dev",
+    "build": "pnpm --filter web build",
+    "functions:dev": "insforge functions dev",
+    "deploy": "pnpm --filter web build && insforge deploy",
+    "smoke": "bash scripts/smoke.sh"
+  }
+}

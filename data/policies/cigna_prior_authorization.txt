@@ -1,0 +1,37 @@
+# Cigna Coverage Policy — Prior Authorization Requirements
+
+## Advanced Imaging (MRI, CT, PET)
+Prior authorization is required for outpatient MRI, CT, and PET imaging
+ordered in a non-emergency setting. Claims denied under CARC 197 for missing
+prior authorization may be appealed successfully when:
+- The referring provider obtained authorization but it was not properly
+  linked to the claim (submit the authorization number/reference), OR
+- The imaging was performed in direct response to acute/emergent symptoms
+  that a reasonable provider would treat as requiring immediate imaging
+  (submit ED notes or acute symptom documentation), OR
+- The member had a documented urgent specialist referral within 48 hours of
+  the imaging order.
+
+## Specialty Infusion Therapy (e.g., infliximab, J1745)
+Prior authorization for biologic infusion therapy requires documentation of:
+- Diagnosis consistent with an FDA-approved or compendia-supported
+  indication, AND
+- Failure of, or contraindication to, at least one conventional
+  (non-biologic) therapy, AND
+- Baseline labs/screening (e.g., TB screening prior to anti-TNF therapy).
+
+Retrospective authorization appeals succeed most often when the failure of
+prior conventional therapy is clearly documented in the chart note preceding
+the infusion date.
+
+## Bundled Surgical Procedures
+Cigna follows standard NCCI PTP bundling edits for procedures performed in
+the same operative session. See payer-specific bundling policy for detail on
+individual code pairs (e.g., 49320/47562).
+
+## Timely Filing
+Standard timely filing limit is 90 days from date of service for
+participating providers. Exceptions are granted for: retroactive Medicaid/
+Medicare eligibility determination, coordination of benefits delays, or
+documented clearinghouse/EDI submission failures — submit proof of the
+qualifying circumstance with the appeal.

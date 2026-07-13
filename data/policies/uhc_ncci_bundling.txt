@@ -1,0 +1,38 @@
+# UnitedHealthcare Reimbursement Policy — NCCI Procedure-to-Procedure Bundling
+
+## General Rule
+UHC follows CMS National Correct Coding Initiative (NCCI) Procedure-to-
+Procedure (PTP) edits. When two CPT codes are linked by an NCCI edit, the
+column 2 code is bundled into the column 1 code UNLESS an appropriate NCCI-
+associated modifier (e.g., -59, -XS, -XU) is appended and clinically
+justified.
+
+## Meniscectomy Bundling (CPT 29880 / 29881)
+CPT 29880 (medial AND lateral meniscectomy) and CPT 29881 (single
+compartment meniscectomy) are mutually exclusive when performed on the SAME
+knee in the SAME session — only the more comprehensive code (29880) should
+be billed. If performed on the CONTRALATERAL knee in the same session,
+modifier -59 or an anatomic modifier (-LT/-RT) applies and both are
+separately payable. Appeals should clarify laterality and cite the operative
+report.
+
+## Diagnostic Laparoscopy Bundling (CPT 49320 / 47562)
+CPT 49320 (diagnostic laparoscopy) is bundled into CPT 47562 (laparoscopic
+cholecystectomy) when the diagnostic laparoscopy is used solely to
+facilitate the therapeutic procedure. It is separately payable ONLY if a
+separate, medically necessary diagnostic evaluation was performed and
+clearly documented as distinct from the therapeutic procedure (e.g.,
+evaluation of unrelated abdominal pathology), with modifier -59.
+
+## Upper GI Endoscopy Bundling (CPT 43235 / 43239)
+CPT 43235 (diagnostic EGD) is bundled into CPT 43239 (EGD with biopsy) when
+performed in the same session as it represents the same encounter escalated
+to a biopsy. Not separately payable regardless of modifier in the absence of
+a distinct, separately identifiable diagnostic indication.
+
+## Advanced Imaging Prior Authorization (CPT 70000–79999 series)
+Prior authorization is required for MRI, CT, and PET imaging except in
+emergency department or inpatient settings. Retrospective authorization may
+be granted on appeal if the imaging was performed under urgent/emergent
+circumstances that precluded prospective authorization, with supporting
+clinical documentation of the urgency.

@@ -1,0 +1,34 @@
+UnitedHealthcare
+Provider Appeals & Grievances
+PO Box 30991
+Salt Lake City, UT 84130
+
+Date: 02/14/2026
+
+RE: Claim Denial Notification
+Patient: Fatima Rahman
+Member ID: UHC-3345219
+Claim Number: CLM-2026-0025540
+Date of Service: 01/20/2026
+
+Dear Provider,
+
+The above claim has been reviewed and denied.
+
+Procedure(s) billed: CPT E0470 (Respiratory assist device, bi-level pressure)
+Diagnosis code(s): G47.30
+
+Reason for denial: Claim lacks information needed for adjudication — a
+signed physician order and sleep study results supporting the diagnosis
+were not received with this claim.
+
+Claim Adjustment Reason Code: 16 (Claim/service lacks information or has
+submission/billing error(s))
+Remittance Advice Remark Code: MA130
+
+Total billed amount: $2,890.00
+
+Resubmit with the required documentation or appeal within 180 days.
+
+Sincerely,
+UnitedHealthcare Claims Department

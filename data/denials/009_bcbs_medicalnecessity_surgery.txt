@@ -1,0 +1,35 @@
+Blue Cross Blue Shield
+Provider Correspondence
+PO Box 660044
+Dallas, TX 75266
+
+Date: 02/28/2026
+
+RE: Claim Denial
+Patient: Derek Wallace
+Member ID: BCBS-9012234
+Claim Number: CLM-2026-0041098
+Date of Service: 01/29/2026
+
+Dear Provider,
+
+The claim referenced above has been denied.
+
+Procedure(s) billed: CPT 63030 (Lumbar laminotomy/discectomy)
+Diagnosis code(s): M51.26
+
+Reason for denial: This service was determined to not be medically
+necessary. Clinical documentation did not demonstrate a minimum of 6 weeks
+of failed conservative therapy as required by coverage policy.
+
+Claim Adjustment Reason Code: 50 (Non-covered services because this is not
+deemed a medical necessity by the payer)
+Remittance Advice Remark Code: N386
+
+Total billed amount: $22,300.00
+
+Please submit an appeal within 180 days with documentation of conservative
+treatment history, imaging, and neurological findings.
+
+Sincerely,
+BCBS Claims Department

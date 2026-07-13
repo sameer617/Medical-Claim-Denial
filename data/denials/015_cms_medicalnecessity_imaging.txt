@@ -1,0 +1,36 @@
+Centers for Medicare & Medicaid Services
+Medicare Administrative Contractor
+PO Box 39
+Baltimore, MD 21244
+
+Date: 03/12/2026
+
+RE: Medicare Remittance Advice — Denial
+Patient: Harold Jennings
+Medicare ID: 3JK6-VG7-OP94
+Claim Number: CLM-2026-0060142
+Date of Service: 02/05/2026
+
+Dear Provider,
+
+The claim referenced above has been denied.
+
+Procedure(s) billed: CPT 71271 (CT thorax, low-dose, for lung cancer
+screening)
+Diagnosis code(s): Z87.891
+
+Reason for denial: Documentation did not establish that the beneficiary met
+the eligibility criteria (age, smoking history, shared decision-making visit)
+required under the National Coverage Determination for lung cancer
+screening.
+
+Claim Adjustment Reason Code: 50 (Non-covered services because this is not
+deemed a medical necessity by the payer)
+
+Total billed amount: $410.00
+
+Submit documentation of eligibility criteria and the shared decision-making
+visit within 120 days to appeal.
+
+Sincerely,
+Medicare Administrative Contractor

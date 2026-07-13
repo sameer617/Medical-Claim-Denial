@@ -1,0 +1,33 @@
+Cigna Healthcare
+Claims Review Unit
+PO Box 188061
+Chattanooga, TN 37422
+
+Date: 03/01/2026
+
+RE: Notice of Adverse Benefit Determination
+Patient: Michael Torres
+Member ID: CIG-1123908
+Claim Number: CLM-2026-0052209
+Date of Service: 09/10/2025
+
+Dear Provider,
+
+Your claim for the service below has been denied.
+
+Procedure(s) billed: CPT 99215 (Office visit, established patient, high
+complexity)
+Diagnosis code(s): E11.65
+
+Reason for denial: This claim was submitted after the 90-day timely filing
+deadline specified in the provider agreement.
+
+Claim Adjustment Reason Code: 29 (The time limit for filing has expired)
+
+Total billed amount: $310.00
+
+Appeals of timely filing denials require documentation of good cause for
+the delay, submitted within 180 days.
+
+Sincerely,
+Cigna Claims Review

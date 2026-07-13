@@ -1,0 +1,35 @@
+Aetna Better Health
+Claims Correspondence Unit
+PO Box 14079
+Lexington, KY 40512
+
+Date: 02/05/2026
+
+RE: Notice of Denial of Payment
+Patient: Linda Prescott
+Member ID: AET-2214477
+Claim Number: CLM-2026-0011209
+Date of Service: 01/12/2026
+
+Dear Provider,
+
+This letter is to inform you that the above-referenced claim has been denied.
+
+Procedure(s) billed: CPT 97110 (Therapeutic exercise), CPT 97140 (Manual
+therapy techniques)
+Diagnosis code(s): M54.5, M62.830
+
+Reason for denial: Continued physical therapy beyond 12 visits was
+determined to not be medically necessary. Documentation did not demonstrate
+objective functional improvement to support additional visits.
+
+Claim Adjustment Reason Code: 50 (Non-covered services because this is not
+deemed a medical necessity by the payer)
+
+Total billed amount: $980.00
+
+You have the right to appeal this decision within 180 days. Submit updated
+functional outcome measures and a revised plan of care.
+
+Sincerely,
+Aetna Claims Review Department

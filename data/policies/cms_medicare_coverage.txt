@@ -1,0 +1,37 @@
+# CMS Medicare — National Coverage Determinations & Filing Rules
+
+## Timely Filing (42 CFR 424.44)
+Medicare claims must be filed within 12 months (1 calendar year) of the date
+of service. Exceptions to the timely filing limit are extremely narrow and
+require one of:
+- Administrative error by CMS or its contractors, OR
+- Retroactive Medicare entitlement determination, OR
+- A "no fault" CMS error affecting claims submission.
+Provider or beneficiary oversight is NOT a qualifying exception. Appeals
+citing only "the claim was filed late" without one of the above grounds are
+very unlikely to be overturned.
+
+## Therapy Benefit Caps and Exceptions (CPT 97000 series)
+The KX modifier exception process allows continued therapy beyond the
+annual threshold when medical necessity is documented in the treatment
+notes: the KX modifier attests that services are medically necessary and
+that documentation justifying the services is on file. Claims denied for
+exceeding the therapy cap can be appealed with a corrected claim including
+the KX modifier and supporting functional documentation.
+
+## Lung Cancer Screening NCD (CPT 71271, G0297)
+Coverage requires ALL of:
+- Age 50-80 (asymptomatic), AND
+- Tobacco smoking history of at least 20 pack-years, AND
+- Current smoker or one who has quit within the last 15 years, AND
+- A written order from a physician/qualified practitioner that includes
+  a shared decision-making visit using a CMS-approved decision aid.
+Appeals must include documentation of all four criteria; absent any one
+of them, the NCD criteria are not met and the appeal is unlikely to
+succeed regardless of clinical benefit.
+
+## Total Joint Arthroplasty
+CMS removed total knee arthroplasty from the inpatient-only list; medical
+necessity documentation requirements largely mirror commercial payer
+standards — degenerative joint disease with imaging correlation and failed
+conservative management.

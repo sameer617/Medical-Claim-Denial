@@ -1,0 +1,36 @@
+UnitedHealthcare
+Provider Appeals & Grievances
+PO Box 30991
+Salt Lake City, UT 84130
+
+Date: 03/02/2026
+
+RE: Claim Denial Notification
+Patient: James Okafor
+Member ID: UHC-5591203
+Claim Number: CLM-2026-0044521
+Date of Service: 01/22/2026
+
+Dear Provider,
+
+The above claim has been reviewed and denied in part.
+
+Procedure(s) billed: CPT 29881 (Knee arthroscopy, meniscectomy), CPT 29880
+(Knee arthroscopy, medial and lateral meniscectomy)
+Diagnosis code(s): M23.202, M23.206
+
+Reason for denial: CPT 29880 is considered bundled into CPT 29881 per
+National Correct Coding Initiative (NCCI) edits and is not separately
+reimbursable when performed in the same operative session on the same knee.
+
+Claim Adjustment Reason Code: 97 (The benefit for this service is included
+in the payment/allowance for another service/procedure that has already
+been adjudicated)
+
+Total billed amount: $6,200.00
+
+You may appeal this determination within 180 days by submitting an appeal
+request with supporting operative notes to the address above.
+
+Sincerely,
+UnitedHealthcare Claims Department
