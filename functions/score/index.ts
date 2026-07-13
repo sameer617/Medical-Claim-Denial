@@ -5,11 +5,11 @@
 // with a prompt — this determinism is the defensible technical claim of the
 // project (see CLAUDE.md "Required patterns #2").
 
-import { corsPreflight, jsonResponse } from "../_shared/cors.ts";
-import { selectOne } from "../_shared/db.ts";
-import { chatText } from "../_shared/llm.ts";
-import { scoreAppeal } from "../_shared/scoreAppeal.ts";
-import type { ApiResult, Denial, Evidence } from "../_shared/types.ts";
+import { corsPreflight, jsonResponse } from "../../shared/cors.ts";
+import { selectOne } from "../../shared/db.ts";
+import { chatText } from "../../shared/llm.ts";
+import { scoreAppeal } from "../../shared/scoreAppeal.ts";
+import type { ApiResult, Denial, Evidence } from "../../shared/types.ts";
 
 type ScoreInput = { denial_id: number; evidence: Evidence[] };
 type ScoreOutput = { score: number; rationale: string };

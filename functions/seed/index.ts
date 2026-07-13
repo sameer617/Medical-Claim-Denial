@@ -5,10 +5,10 @@
 // here — this endpoint only seeds payers (already in scripts/seed.sql) plus
 // resets denial-derived tables so the demo can be re-run cleanly.
 
-import { corsPreflight, jsonResponse } from "../_shared/cors.ts";
-import { deleteAll, selectAll } from "../_shared/db.ts";
-import { optionalEnv } from "../_shared/env.ts";
-import type { ApiResult, Payer } from "../_shared/types.ts";
+import { corsPreflight, jsonResponse } from "../../shared/cors.ts";
+import { deleteAll, selectAll } from "../../shared/db.ts";
+import { optionalEnv } from "../../shared/env.ts";
+import type { ApiResult, Payer } from "../../shared/types.ts";
 
 type SeedOutput = { counts: Record<string, number> };
 

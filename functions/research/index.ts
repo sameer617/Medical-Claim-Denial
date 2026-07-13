@@ -4,11 +4,11 @@
 // denial's payer sub-tenant) and a You.com live search restricted to that
 // payer's domain. Persists results as `evidence` rows.
 
-import { corsPreflight, jsonResponse } from "../_shared/cors.ts";
-import { selectOne, insertOne } from "../_shared/db.ts";
-import { recallPolicies, recallPrecedents } from "../_shared/hydra.ts";
-import { searchPayerPolicy } from "../_shared/youcom.ts";
-import type { ApiResult, Denial, Evidence, Payer } from "../_shared/types.ts";
+import { corsPreflight, jsonResponse } from "../../shared/cors.ts";
+import { selectOne, insertOne } from "../../shared/db.ts";
+import { recallPolicies, recallPrecedents } from "../../shared/hydra.ts";
+import { searchPayerPolicy } from "../../shared/youcom.ts";
+import type { ApiResult, Denial, Evidence, Payer } from "../../shared/types.ts";
 
 type ResearchInput = { denial_id: number };
 

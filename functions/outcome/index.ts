@@ -4,10 +4,10 @@
 // sub-tenant memory via addOutcomeMemory. This is the learning loop —
 // DO NOT SKIP (see CLAUDE.md "the learning loop — DO NOT CUT").
 
-import { corsPreflight, jsonResponse } from "../_shared/cors.ts";
-import { selectOne, insertOne, updateWhere } from "../_shared/db.ts";
-import { addOutcomeMemory } from "../_shared/hydra.ts";
-import type { Appeal, ApiResult, Denial, OutcomeResult, Payer } from "../_shared/types.ts";
+import { corsPreflight, jsonResponse } from "../../shared/cors.ts";
+import { selectOne, insertOne, updateWhere } from "../../shared/db.ts";
+import { addOutcomeMemory } from "../../shared/hydra.ts";
+import type { Appeal, ApiResult, Denial, OutcomeResult, Payer } from "../../shared/types.ts";
 
 type OutcomeInput = { appeal_id: number; result: OutcomeResult; notes?: string };
 

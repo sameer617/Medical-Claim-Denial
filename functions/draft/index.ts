@@ -5,11 +5,11 @@
 // per CLAUDE.md "Required patterns #1" (anti-hallucination). One retry with
 // a corrective hint on invalid citations; fail hard on a second miss.
 
-import { corsPreflight, jsonResponse } from "../_shared/cors.ts";
-import { selectOne, selectAll, insertOne, updateWhere } from "../_shared/db.ts";
-import { chatJson } from "../_shared/llm.ts";
-import { scoreAppeal } from "../_shared/scoreAppeal.ts";
-import type { Appeal, ApiResult, Denial, Evidence } from "../_shared/types.ts";
+import { corsPreflight, jsonResponse } from "../../shared/cors.ts";
+import { selectOne, selectAll, insertOne, updateWhere } from "../../shared/db.ts";
+import { chatJson } from "../../shared/llm.ts";
+import { scoreAppeal } from "../../shared/scoreAppeal.ts";
+import type { Appeal, ApiResult, Denial, Evidence } from "../../shared/types.ts";
 
 type DraftInput = { denial_id: number };
 type DraftLLMOutput = { draft_md: string; rationale: string };

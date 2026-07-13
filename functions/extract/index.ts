@@ -4,9 +4,9 @@
 // caller (frontend) reviews/edits the extracted fields, then persists via a
 // follow-up insert. Never throws across the boundary.
 
-import { corsPreflight, jsonResponse } from "../_shared/cors.ts";
-import { chatJson } from "../_shared/llm.ts";
-import type { ApiResult, Denial } from "../_shared/types.ts";
+import { corsPreflight, jsonResponse } from "../../shared/cors.ts";
+import { chatJson } from "../../shared/llm.ts";
+import type { ApiResult, Denial } from "../../shared/types.ts";
 
 type ExtractInput = { letter_text: string; payer_id: number };
 

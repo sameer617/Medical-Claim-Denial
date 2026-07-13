@@ -4,11 +4,11 @@
 // medical necessity", "shorten it"), bumping the version. Same citation
 // validation as /draft — never relax that rule for a regenerate.
 
-import { corsPreflight, jsonResponse } from "../_shared/cors.ts";
-import { selectOne, selectAll, insertOne } from "../_shared/db.ts";
-import { chatJson } from "../_shared/llm.ts";
-import { scoreAppeal } from "../_shared/scoreAppeal.ts";
-import type { Appeal, ApiResult, Denial, Evidence } from "../_shared/types.ts";
+import { corsPreflight, jsonResponse } from "../../shared/cors.ts";
+import { selectOne, selectAll, insertOne } from "../../shared/db.ts";
+import { chatJson } from "../../shared/llm.ts";
+import { scoreAppeal } from "../../shared/scoreAppeal.ts";
+import type { Appeal, ApiResult, Denial, Evidence } from "../../shared/types.ts";
 
 type RegenerateInput = { appeal_id: number; hint: string };
 type DraftLLMOutput = { draft_md: string; rationale: string };

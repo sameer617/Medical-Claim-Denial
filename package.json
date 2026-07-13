@@ -11,6 +11,7 @@
     "dev": "pnpm --filter web dev",
     "build": "pnpm --filter web build",
     "functions:dev": "insforge functions dev",
+    "functions:deploy": "bash scripts/deploy_functions.sh",
     "deploy": "pnpm --filter web build && insforge deploy",
     "smoke": "bash scripts/smoke.sh"
   }
