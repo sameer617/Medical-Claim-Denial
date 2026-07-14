@@ -1,8 +1,12 @@
-// Thin client for the Insforge Model Gateway (OpenAI-compatible).
+// Thin client for OpenRouter (OpenAI-compatible chat completions).
 // All LLM calls MUST go through here — never call Anthropic directly.
-// Keeps credentials in one place and gives Insforge-side logging.
+// Insforge's Model Gateway proxy (/model-gateway/v1) is gone; the current
+// documented path is direct OpenRouter calls using the OPENROUTER_API_KEY
+// Insforge provisions per project (see /api/ai/openrouter/api-key).
 
 import { requireEnv } from "./env.ts";
+
+const OPENROUTER_BASE_URL = "https://openrouter.ai/api/v1";
 
 export type ChatMessage = { role: "system" | "user" | "assistant"; content: string };
 
@@ -14,11 +18,10 @@ async function chatCompletion(
   messages: ChatMessage[],
   opts: { json?: boolean; temperature?: number } = {}
 ): Promise<string> {
-  const baseUrl = requireEnv("LLM_BASE_URL");
   const model = requireEnv("LLM_MODEL");
-  const apiKey = requireEnv("INSFORGE_API_KEY");
+  const apiKey = requireEnv("OPENROUTER_API_KEY");
 
-  const res = await fetch(`${baseUrl}/chat/completions`, {
+  const res = await fetch(`${OPENROUTER_BASE_URL}/chat/completions`, {
     method: "POST",
     headers: {
       "Content-Type": "application/json",
@@ -28,18 +31,19 @@ async function chatCompletion(
       model,
       messages,
       temperature: opts.temperature ?? 0.2,
+      max_tokens: 4096,
       ...(opts.json ? { response_format: { type: "json_object" } } : {}),
     }),
   });
 
   if (!res.ok) {
     const text = await res.text().catch(() => "");
-    throw new Error(`Model gateway error ${res.status}: ${text}`);
+    throw new Error(`OpenRouter error ${res.status}: ${text}`);
   }
 
   const data = (await res.json()) as ChatCompletionResponse;
   const content = data.choices?.[0]?.message?.content;
-  if (!content) throw new Error("Model gateway returned no content");
+  if (!content) throw new Error("OpenRouter returned no content");
   return content;
 }
 

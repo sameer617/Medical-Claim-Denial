@@ -1,67 +1,98 @@
-// Insforge SDK client for edge functions. Edge functions talk to Postgres
-// through PostgREST via @insforge/sdk, not a raw driver — Insforge does not
-// expose a direct Postgres connection string to edge function runtimes.
-// Admin-only raw SQL stays on the MCP side (run-raw-sql) and in scripts/.
+// Insforge REST API client for edge functions, using plain fetch() against
+// the PostgREST-style /api/database/records/{table} endpoint.
+//
+// NOT using npm:@insforge/sdk: importing that package inside an edge function
+// reproducibly breaks the Insforge build pipeline with "Event iterator
+// validation failed" (confirmed on two separate projects — a function with
+// zero imports deploys fine, the same function importing npm:@insforge/sdk
+// does not). Raw fetch avoids the import entirely.
 
-import { createClient } from "npm:@insforge/sdk";
 import { requireEnv } from "./env.ts";
 
-let client: ReturnType<typeof createClient> | null = null;
+type Filter = { field: string; value: unknown };
 
-export function getClient() {
-  if (!client) {
-    client = createClient({
-      baseUrl: requireEnv("INSFORGE_PROJECT_URL"),
-      apiKey: requireEnv("INSFORGE_API_KEY"),
-    });
+// Minimal fluent builder supporting only .eq(), since every caller in this
+// codebase filters on a single equality condition.
+class QueryBuilder {
+  filter: Filter | null = null;
+  eq(field: string, value: unknown): this {
+    this.filter = { field, value };
+    return this;
   }
-  return client;
 }
 
-function unwrap<T>(data: T | null, error: unknown, context: string): T {
-  if (error) {
-    throw new Error(`${context}: ${error instanceof Error ? error.message : JSON.stringify(error)}`);
-  }
-  if (data === null) {
-    throw new Error(`${context}: no data returned`);
-  }
-  return data;
+function baseUrl(): string {
+  return requireEnv("INSFORGE_PROJECT_URL").replace(/\/$/, "");
 }
 
-export async function selectAll<T>(table: string, build?: (q: any) => any): Promise<T[]> {
-  let q = getClient().database.from(table).select("*");
-  if (build) q = build(q);
-  const { data, error } = await q;
-  if (error) throw new Error(`selectAll(${table}): ${error instanceof Error ? error.message : JSON.stringify(error)}`);
-  return (data as T[]) ?? [];
+function authHeaders(extra?: Record<string, string>): Record<string, string> {
+  return {
+    Authorization: `Bearer ${requireEnv("INSFORGE_API_KEY")}`,
+    "Content-Type": "application/json",
+    ...extra,
+  };
 }
 
-export async function selectOne<T>(table: string, build: (q: any) => any): Promise<T | null> {
-  const q = build(getClient().database.from(table).select("*"));
-  const { data, error } = await q.maybeSingle();
-  if (error) throw new Error(`selectOne(${table}): ${error instanceof Error ? error.message : JSON.stringify(error)}`);
-  return (data as T) ?? null;
+async function parseResponse<T>(res: Response, context: string): Promise<T> {
+  const text = await res.text();
+  if (!res.ok) {
+    throw new Error(`${context}: HTTP ${res.status}: ${text}`);
+  }
+  return text ? (JSON.parse(text) as T) : (null as T);
+}
+
+export function query(): QueryBuilder {
+  return new QueryBuilder();
+}
+
+export async function selectAll<T>(table: string, build?: (q: QueryBuilder) => QueryBuilder): Promise<T[]> {
+  const q = build ? build(new QueryBuilder()) : new QueryBuilder();
+  const params = new URLSearchParams();
+  if (q.filter) params.set(q.filter.field, `eq.${q.filter.value}`);
+  const url = `${baseUrl()}/api/database/records/${table}${params.toString() ? `?${params}` : ""}`;
+  const res = await fetch(url, { headers: authHeaders() });
+  return parseResponse<T[]>(res, `selectAll(${table})`);
+}
+
+export async function selectOne<T>(table: string, build: (q: QueryBuilder) => QueryBuilder): Promise<T | null> {
+  const rows = await selectAll<T>(table, build);
+  return rows[0] ?? null;
 }
 
 export async function insertOne<T>(table: string, values: Record<string, unknown>): Promise<T> {
-  const { data, error } = await getClient().database.from(table).insert([values]).select();
-  const rows = unwrap(data, error, `insertOne(${table})`);
-  return (rows as T[])[0];
+  const res = await fetch(`${baseUrl()}/api/database/records/${table}`, {
+    method: "POST",
+    headers: authHeaders({ Prefer: "return=representation" }),
+    body: JSON.stringify([values]),
+  });
+  const rows = await parseResponse<T[]>(res, `insertOne(${table})`);
+  return rows[0];
 }
 
 export async function updateWhere<T>(
   table: string,
   values: Record<string, unknown>,
-  build: (q: any) => any
+  build: (q: QueryBuilder) => QueryBuilder
 ): Promise<T[]> {
-  const q = build(getClient().database.from(table).update(values));
-  const { data, error } = await q.select();
-  if (error) throw new Error(`updateWhere(${table}): ${error instanceof Error ? error.message : JSON.stringify(error)}`);
-  return (data as T[]) ?? [];
+  const q = build(new QueryBuilder());
+  const params = new URLSearchParams();
+  if (q.filter) params.set(q.filter.field, `eq.${q.filter.value}`);
+  const res = await fetch(`${baseUrl()}/api/database/records/${table}?${params}`, {
+    method: "PATCH",
+    headers: authHeaders({ Prefer: "return=representation" }),
+    body: JSON.stringify(values),
+  });
+  return parseResponse<T[]>(res, `updateWhere(${table})`);
 }
 
 export async function deleteAll(table: string): Promise<void> {
-  // Insforge requires a filter on delete; ids are always > 0, so this clears every row.
-  const { error } = await getClient().database.from(table).delete().gt("id", 0);
-  if (error) throw new Error(`deleteAll(${table}): ${error instanceof Error ? error.message : JSON.stringify(error)}`);
+  // Insforge requires a filter on delete; every row's id is > 0, so this clears the table.
+  const res = await fetch(`${baseUrl()}/api/database/records/${table}?id=gt.0`, {
+    method: "DELETE",
+    headers: authHeaders(),
+  });
+  if (!res.ok && res.status !== 204) {
+    const text = await res.text().catch(() => "");
+    throw new Error(`deleteAll(${table}): HTTP ${res.status}: ${text}`);
+  }
 }

@@ -63,7 +63,11 @@ export default async function handler(req: Request): Promise<Response> {
     const evidence = await selectAll<Evidence>("evidence", (q) => q.eq("denial_id", denial.id));
     const evidenceIds = evidence.map((e) => e.id);
 
-    const userPrompt = draftPrompt(denial, evidence);
+    // Cap what goes into the prompt to the strongest evidence — a long
+    // evidence list drives generation time well past the platform's gateway
+    // timeout. scoreAppeal() and citation validation still see the full set.
+    const topEvidence = [...evidence].sort((a, b) => b.score - a.score).slice(0, 5);
+    const userPrompt = draftPrompt(denial, topEvidence);
 
     let llmOut = await chatJson<DraftLLMOutput>([
       { role: "system", content: SYSTEM_PROMPT },

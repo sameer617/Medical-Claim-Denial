@@ -9,6 +9,10 @@ apps/web/.env
 apps/web/.env.local
 !.env.example
 
+# mcp — contains a live Insforge admin API key
+.mcp.json
+!.mcp.json.example
+
 # python
 venv/
 .venv/
@@ -32,3 +36,18 @@ Thumbs.db
 # logs
 *.log
 npm-debug.log*
+
+# InsForge & AI agent skills
+.insforge
+.agent
+.agents
+.augment
+.claude/settings.local.json
+.cline
+.github/copilot*
+.kilocode
+.qoder
+.qwen
+.roo
+.trae
+.windsurf

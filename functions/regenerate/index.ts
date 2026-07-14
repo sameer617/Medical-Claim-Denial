@@ -66,7 +66,9 @@ export default async function handler(req: Request): Promise<Response> {
     const evidence = await selectAll<Evidence>("evidence", (q) => q.eq("denial_id", denial.id));
     const evidenceIds = evidence.map((e) => e.id);
 
-    const userPrompt = regeneratePrompt(denial, evidence, previous.draft_md, input.hint);
+    // Cap what goes into the prompt to the strongest evidence — see /draft.
+    const topEvidence = [...evidence].sort((a, b) => b.score - a.score).slice(0, 5);
+    const userPrompt = regeneratePrompt(denial, topEvidence, previous.draft_md, input.hint);
 
     let llmOut = await chatJson<DraftLLMOutput>([
       { role: "system", content: SYSTEM_PROMPT },

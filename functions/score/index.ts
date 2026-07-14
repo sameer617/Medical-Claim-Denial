@@ -7,7 +7,7 @@
 
 import { corsPreflight, jsonResponse } from "../_shared/cors.ts";
 import { selectOne } from "../_shared/db.ts";
-import { chatText } from "../_shared/llm.ts";
+import { chatJson } from "../_shared/llm.ts";
 import { scoreAppeal } from "../_shared/scoreAppeal.ts";
 import type { ApiResult, Denial, Evidence } from "../_shared/types.ts";
 
@@ -41,22 +41,13 @@ export default async function handler(req: Request): Promise<Response> {
       .map((e) => `- [${e.source_type}] ${e.title} (score ${e.score.toFixed(2)}): ${e.snippet.slice(0, 200)}`)
       .join("\n");
 
-    const raw = await chatText([
+    const { rationale } = await chatJson<{ rationale: string }>([
       { role: "system", content: RATIONALE_SYSTEM_PROMPT },
       {
         role: "user",
         content: `CARC: ${denial.carc_code}\nDenial reason: ${denial.denial_reason_raw}\nBilled amount: $${denial.billed_amount}\nAppealability score: ${score}\n\nEvidence:\n${evidenceSummary || "(none found)"}`,
       },
     ]);
-
-    let rationale: string;
-    try {
-      rationale = (JSON.parse(raw) as { rationale: string }).rationale;
-    } catch {
-      // Rationale is prose support text, not a structural contract — fall back
-      // to the raw text rather than failing the whole score call.
-      rationale = raw;
-    }
 
     return jsonResponse({ ok: true, data: { score, rationale } } satisfies ApiResult<ScoreOutput>);
   } catch (err) {

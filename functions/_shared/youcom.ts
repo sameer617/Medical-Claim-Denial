@@ -56,10 +56,12 @@ export async function searchPayerPolicy(payerSlug: string, query: string): Promi
   }
 
   const raw = await res.json();
-  const hits: YouSearchHit[] = (raw.hits ?? raw.results ?? []).map((h: Record<string, string>) => ({
-    title: h.title ?? "",
-    url: h.url ?? "",
-    snippet: h.snippet ?? h.description ?? "",
+  // You.com's actual shape: { results: { web: [{ url, title, description, snippets }] } }
+  const webResults: Array<Record<string, unknown>> = raw.results?.web ?? [];
+  const hits: YouSearchHit[] = webResults.map((h) => ({
+    title: (h.title as string) ?? "",
+    url: (h.url as string) ?? "",
+    snippet: (h.description as string) ?? (Array.isArray(h.snippets) ? h.snippets[0] : "") ?? "",
   }));
 
   // Best-effort cache write; a duplicate-key race from a concurrent request

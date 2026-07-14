@@ -19,7 +19,20 @@ async function post<T>(path: string, body: unknown): Promise<T> {
     body: JSON.stringify(body),
   });
 
-  const result = (await res.json()) as ApiResult<T>;
+  const text = await res.text();
+  let result: ApiResult<T>;
+  try {
+    result = JSON.parse(text) as ApiResult<T>;
+  } catch {
+    // Non-JSON response (e.g. a gateway timeout HTML page) — the request may
+    // still have completed on the backend; surface a clear message instead of
+    // the raw parse error.
+    throw new Error(
+      res.ok
+        ? "Server returned an unexpected response. It may still be processing — check back shortly."
+        : `Request failed (${res.status}). It may still be processing — check back shortly.`
+    );
+  }
   if (!result.ok) {
     throw new Error(result.error);
   }
